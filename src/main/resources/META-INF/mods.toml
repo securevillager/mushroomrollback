@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="mushroomrollback"
+version="1.0.0"
+displayName="Mushroom Portal Frame Rollback"
+authors="you"
+description='''
+Rolls back the vanilla bug fix that prevented huge red/brown mushroom growth
+from overwriting blocks such as end portal frames. Restores the pre-fix
+"overwrite anything" behavior for mushroom bonemeal growth.
+'''
+
+[[dependencies.mushroomrollback]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mushroomrollback]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
